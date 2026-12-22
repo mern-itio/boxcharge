@@ -1,8 +1,6 @@
 @import "tailwindcss" source(none);
 @source "../src";
 @import "tw-animate-css";
-@import "./styles/bitrix-form.css";
-
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
